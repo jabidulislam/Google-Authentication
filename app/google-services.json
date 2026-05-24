@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "94081074913",
+    "project_id": "authentication-9c22c",
+    "storage_bucket": "authentication-9c22c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:94081074913:android:d738504030d4c3144c99a0",
+        "android_client_info": {
+          "package_name": "com.alifsoft.googleauthentication"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "94081074913-sqn0j9imqdk4mq8f697sqssncra3ne0c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA35sC0c-6btNCFhftXr8mj5OGPGZJK4V4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "94081074913-sqn0j9imqdk4mq8f697sqssncra3ne0c.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
